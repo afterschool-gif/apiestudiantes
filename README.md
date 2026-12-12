@@ -1,7 +1,7 @@
 # apiestudiantes
 
 API REST de estudiantes (Spring Boot 3 + JPA + MySQL) desplegada en Railway.
-GA10 · ADSO · María José Ordóñez Mendoza · Ficha 3186683
+GA10 · ADSO · Ficha 3186683
 
 Rutas:
 - GET    /api/estudiantes/listar
